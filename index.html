@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Climate Action Pledge</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- HERO SECTION -->
+    <section class="hero" id="hero">
+      <h1>Take the Climate Action Pledge 🌍</h1>
+      <p>Small steps create big change. Join the movement today!</p>
+      <button onclick="scrollToForm()">Take the Pledge</button>
+    </section>
+
+    <!-- KPI SECTION -->
+    <section class="kpi" id="kpi">
+      <h2>Live Impact</h2>
+      <div class="stats">
+        <div><strong>Target:</strong> 1,000,000 pledges</div>
+        <div><strong>Achieved:</strong> <span id="pledgeCount">0</span></div>
+        <div><strong>Students:</strong> <span id="studentsCount">0</span></div>
+        <div>
+          <strong>Working Professionals:</strong>
+          <span id="professionalsCount">0</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WHY SECTION -->
+    <section class="why">
+      <h2>Why Take Climate Action?</h2>
+      <p>
+        Every individual action matters! Together, we can protect our planet for
+        future generations.
+      </p>
+    </section>
+
+    <!-- PLEDGE FORM -->
+    <section class="form-section" id="pledgeForm">
+      <h2>Take the Pledge</h2>
+      <form id="form">
+        <input type="text" id="name" placeholder="Full Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="text" id="mobile" placeholder="Mobile Number" required />
+        <select id="state">
+          <option value="">Select State</option>
+          <option>Delhi</option>
+          <option>Maharashtra</option>
+          <option>Karnataka</option>
+          <option>Tamil Nadu</option>
+        </select>
+
+        <label>Profile Type:</label>
+        <select id="profile">
+          <option>Student</option>
+          <option>Working Professional</option>
+          <option>Other</option>
+        </select>
+
+        <h3>Commitment Themes:</h3>
+        <div class="commitments">
+          <label><input type="checkbox" value="Save Water" /> Save Water</label>
+          <label
+            ><input type="checkbox" value="Avoid Plastic" /> Avoid
+            Plastic</label
+          >
+          <label
+            ><input type="checkbox" value="Plant Trees" /> Plant Trees</label
+          >
+          <label
+            ><input type="checkbox" value="Use Public Transport" /> Use Public
+            Transport</label
+          >
+          <label
+            ><input type="checkbox" value="Reduce Waste" /> Reduce Waste</label
+          >
+          <label><input type="checkbox" value="Recycle" /> Recycle</label>
+        </div>
+
+        <p class="privacy">
+          📢 We collect your email & mobile only for validation. They will NOT
+          be shown publicly.
+        </p>
+
+        <button type="submit">Submit Pledge</button>
+      </form>
+    </section>
+
+    <!-- CERTIFICATE -->
+    <section class="certificate" id="certificate" style="display: none">
+      <h2>🎉 Certificate of Climate Action 🎉</h2>
+      <p id="certName"></p>
+      <p>Cool Enough to Care!</p>
+      <p id="certHearts"></p>
+      <button onclick="downloadCert()">Download Certificate</button>
+    </section>
+
+    <!-- PLEDGE WALL -->
+    <section class="pledge-wall">
+      <h2>🌿 Public Pledge Wall</h2>
+      <table id="pledgeTable">
+        <tr>
+          <th>Pledge ID</th>
+          <th>Name</th>
+          <th>Date</th>
+          <th>State</th>
+          <th>Profile</th>
+          <th>❤️ Love for Planet</th>
+        </tr>
+      </table>
+    </section>
+
+    <footer>
+      <p>
+        📞 Privacy Note: Your contact info is private & used only for
+        engagement.
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
